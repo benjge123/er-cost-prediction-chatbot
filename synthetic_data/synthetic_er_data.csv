@@ -1,0 +1,501 @@
+patient_id,visit_date,symptoms,symptom_category,diagnosis,procedures,severity,insurance_type,base_cost,adjusted_cost,zip_code
+P0000,2023-06-07,stomach cramps,abdominal pain,pancreatitis,"CT scan, blood tests, IV fluids, pain management",6,private,7083,4958,22977
+P0001,2024-04-21,"lightheadedness, loss of balance",dizziness,vertigo,"medication administration, head maneuvers",2,uninsured,1649,1649,86289
+P0002,2024-11-29,"radiating pain, severe back pain, muscle spasms",back pain,sciatica,"pain management, steroid injection",7,uninsured,3564,3564,96444
+P0003,2024-06-08,"sweating, high temperature",fever,sepsis,"blood cultures, IV antibiotics, IV fluids, vasopressors",1,medicaid,4436,1774,51530
+P0004,2023-08-08,"chills, sweating, high temperature",fever,urinary tract infection,"urinalysis, urine culture, IV antibiotics",9,private,2261,1582,22191
+P0005,2024-08-11,inability to move affected area,broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",6,medicare,7704,3852,65254
+P0006,2023-10-02,"fever of 102+, high temperature, sweating",fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",5,medicare,2189,1094,87621
+P0007,2024-05-15,"hives, anaphylaxis, itching",allergic reaction,food allergy,"antihistamine administration, education",6,uninsured,1027,1027,35702
+P0008,2023-04-14,"swelling, itching, hives",allergic reaction,medication reaction,supportive care,2,medicare,2636,1318,58860
+P0009,2025-02-14,"inability to move affected area, severe pain",broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",5,medicaid,7680,3072,87466
+P0010,2023-04-13,"respiratory distress, wheezing, unable to catch breath",difficulty breathing,COPD,"pulmonary function tests, steroids, oxygen therapy",8,uninsured,2414,2414,79560
+P0011,2023-06-05,"sweating, high temperature",fever,urinary tract infection,"urinalysis, urine culture, IV antibiotics",4,medicaid,3019,1207,98281
+P0012,2024-12-31,"lightheadedness, loss of balance, vertigo",dizziness,inner ear infection,"medication administration, balance testing",4,uninsured,2545,2545,85983
+P0013,2023-11-18,difficulty moving,back pain,sciatica,"pain management, steroid injection",10,private,1736,1215,17781
+P0014,2025-01-02,gash,laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",9,private,4533,3173,77068
+P0015,2024-10-01,"high temperature, sweating",fever,urinary tract infection,"urinalysis, urine culture, IV antibiotics",7,uninsured,3403,3403,96856
+P0016,2023-08-16,"swelling, anaphylaxis, itching",allergic reaction,medication reaction,supportive care,7,medicaid,1974,789,59899
+P0017,2023-11-02,"crushing chest pain, radiating pain to left arm",chest pain,angina,"EKG, stress test, medication administration",8,medicaid,3347,1338,63032
+P0018,2024-01-11,"worst headache of life, throbbing head pain",headache,meningitis,"lumbar puncture, blood cultures, IV antibiotics",8,medicare,3627,1813,13407
+P0019,2024-01-11,radiating pain,back pain,lumbar strain,"pain management, physical therapy referral",10,medicare,1769,884,22650
+P0020,2023-04-23,"shortness of breath, unable to catch breath",difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",8,private,2756,1929,63256
+P0021,2024-06-07,unable to catch breath,difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",3,medicaid,2472,988,23566
+P0022,2023-10-01,lower right quadrant pain,abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",3,private,20348,14243,90891
+P0023,2024-04-10,"difficulty moving, severe back pain",back pain,lumbar strain,"pain management, physical therapy referral",8,medicaid,2147,858,85760
+P0024,2024-08-13,"difficulty moving, radiating pain, severe back pain",back pain,herniated disc,"MRI, pain management, neurosurgery consult",9,medicaid,4923,1969,66516
+P0025,2023-08-23,"stomach cramps, lower right quadrant pain",abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",2,uninsured,20922,20922,49483
+P0026,2024-07-01,"stomach cramps, severe abdominal pain",abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",4,medicaid,17179,6871,13544
+P0027,2024-03-26,"radiating pain, severe back pain",back pain,lumbar strain,"pain management, physical therapy referral",10,private,1889,1322,95402
+P0028,2025-01-29,"migraine, worst headache of life",headache,tension headache,"pain management, physical exam",1,private,2010,1407,63529
+P0029,2023-06-01,"deep cut, gash",laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",10,uninsured,6545,6545,95444
+P0030,2025-01-31,abdominal tenderness,abdominal pain,gastritis,"endoscopy, H. pylori test, medication administration",1,medicare,3750,1875,99765
+P0031,2023-10-11,inability to move affected area,broken bone,fracture - simple,"X-ray, casting, pain management",5,medicare,2499,1249,18305
+P0032,2023-08-21,"deformity, swelling",broken bone,fracture - stress,"X-ray, MRI, casting, pain management",4,medicare,7648,3824,54647
+P0033,2023-11-25,stomach cramps,abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",6,medicare,11875,5937,61287
+P0034,2025-03-07,"swelling, itching, anaphylaxis",allergic reaction,mild allergic reaction,"antihistamine administration, observation",8,private,2338,1636,54369
+P0035,2024-12-21,"lower right quadrant pain, severe abdominal pain",abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",10,uninsured,13270,13270,87352
+P0036,2024-07-19,"difficulty moving, severe back pain",back pain,lumbar strain,"pain management, physical therapy referral",5,uninsured,2547,2547,38554
+P0037,2024-10-25,severe abdominal pain,abdominal pain,diverticulitis,"CT scan, blood tests, IV antibiotics",5,medicaid,6189,2475,87502
+P0038,2025-01-26,"difficulty moving, muscle spasms",back pain,kidney infection,"urinalysis, IV antibiotics, pain management",3,medicare,2257,1128,87133
+P0039,2023-04-02,"shortness of breath, unable to catch breath, wheezing",difficulty breathing,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",5,private,2673,1871,56948
+P0040,2023-08-16,"radiating pain, severe back pain, muscle spasms",back pain,herniated disc,"MRI, pain management, neurosurgery consult",7,medicare,3819,1909,37096
+P0041,2023-09-26,chest pressure,chest pain,angina,"EKG, stress test, medication administration",6,medicaid,3236,1294,33789
+P0042,2024-07-25,"radiating pain to left arm, crushing chest pain, chest pressure",chest pain,GERD,"medication administration, counseling",7,medicaid,1818,727,84704
+P0043,2024-10-31,"crushing chest pain, radiating pain to left arm, chest tightness",chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",9,uninsured,6214,6214,40253
+P0044,2023-07-22,"lightheadedness, vertigo",dizziness,stroke,"CT scan, MRI, thrombolytic therapy, neurology consult",5,private,16726,11708,12458
+P0045,2024-10-24,"severe pain, inability to move affected area",broken bone,fracture - stress,"X-ray, MRI, casting, pain management",8,medicare,5167,2583,92623
+P0046,2025-03-13,"crushing chest pain, radiating pain to left arm, chest pressure",chest pain,heart attack,"EKG, troponin test, cardiac catheterization, stent placement",7,medicaid,32385,12954,50467
+P0047,2023-08-30,"difficulty moving, severe back pain",back pain,kidney infection,"urinalysis, IV antibiotics, pain management",7,uninsured,3680,3680,86055
+P0048,2024-10-07,deformity,broken bone,fracture - simple,"X-ray, casting, pain management",8,medicare,3448,1724,40017
+P0049,2023-05-31,severe back pain,back pain,herniated disc,"MRI, pain management, neurosurgery consult",7,private,5331,3731,89542
+P0050,2025-01-24,"radiating pain to left arm, chest pressure, crushing chest pain",chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",9,medicare,4278,2139,36184
+P0051,2024-07-09,"abdominal tenderness, stomach cramps",abdominal pain,diverticulitis,"CT scan, blood tests, IV antibiotics",3,medicaid,5919,2367,39008
+P0052,2025-02-06,"lightheadedness, fainting, loss of balance",dizziness,orthostatic hypotension,"IV fluids, medication adjustment",5,medicare,1354,677,28389
+P0053,2023-09-15,"abdominal tenderness, lower right quadrant pain, stomach cramps",abdominal pain,gastritis,"endoscopy, H. pylori test, medication administration",10,medicaid,3954,1581,95636
+P0054,2025-02-22,"sweating, fever of 102+",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",9,uninsured,4862,4862,24345
+P0055,2023-07-22,"stomach cramps, lower right quadrant pain",abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",9,uninsured,13383,13383,23356
+P0056,2023-10-27,"throbbing head pain, severe headache, migraine",headache,migraine,"pain management, IV fluids, medication administration",1,medicaid,2173,869,68895
+P0057,2024-12-15,"severe pain, swelling",broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",6,uninsured,9431,9431,77797
+P0058,2023-05-18,"sweating, fever of 102+",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",7,private,3747,2622,35683
+P0059,2023-09-05,"deformity, inability to move affected area",broken bone,fracture - stress,"X-ray, MRI, casting, pain management",4,private,6836,4785,83837
+P0060,2023-07-26,"throbbing head pain, migraine",headache,cluster headache,"oxygen therapy, pain management",5,uninsured,2148,2148,84275
+P0061,2023-06-19,"loss of balance, lightheadedness",dizziness,TIA,"CT scan, MRI, carotid ultrasound, neurology consult",9,medicaid,8168,3267,29024
+P0062,2023-11-05,"chest pressure, chest tightness, radiating pain to left arm",chest pain,costochondritis,"physical exam, pain management",5,medicaid,1399,559,43498
+P0063,2023-06-14,"itching, swelling, anaphylaxis",allergic reaction,medication reaction,supportive care,1,uninsured,3003,3003,11813
+P0064,2023-06-13,"severe pain, inability to move affected area",broken bone,fracture - simple,"X-ray, casting, pain management",7,uninsured,3938,3938,82418
+P0065,2024-08-22,"swelling, hives",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",6,uninsured,3151,3151,52966
+P0066,2024-11-28,loss of balance,dizziness,TIA,"CT scan, MRI, carotid ultrasound, neurology consult",5,medicaid,7955,3182,39120
+P0067,2024-06-18,abdominal tenderness,abdominal pain,diverticulitis,"CT scan, blood tests, IV antibiotics",7,medicaid,7181,2872,72935
+P0068,2025-03-11,"severe pain, swelling",broken bone,fracture - simple,"X-ray, casting, pain management",1,medicare,4048,2024,68118
+P0069,2024-11-21,deep cut,laceration,wound requiring sutures,"wound cleaning, suturing, tetanus shot",1,private,2460,1722,77857
+P0070,2024-09-19,itching,allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",1,medicaid,3775,1510,33238
+P0071,2024-01-03,"lightheadedness, fainting",dizziness,stroke,"CT scan, MRI, thrombolytic therapy, neurology consult",10,medicaid,19512,7804,32667
+P0072,2024-05-13,loss of balance,dizziness,stroke,"CT scan, MRI, thrombolytic therapy, neurology consult",8,uninsured,14942,14942,24986
+P0073,2024-12-05,"migraine, throbbing head pain, worst headache of life",headache,cluster headache,"oxygen therapy, pain management",1,uninsured,1632,1632,92547
+P0074,2024-02-24,muscle spasms,back pain,spinal stenosis,"MRI, pain management, neurosurgery consult",5,uninsured,4344,4344,35001
+P0075,2024-10-26,muscle spasms,back pain,lumbar strain,"pain management, physical therapy referral",10,medicare,1397,698,93258
+P0076,2023-09-16,"bleeding wound, deep cut, gash",laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",1,private,3552,2486,98829
+P0077,2024-03-10,"hives, swelling",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",6,medicaid,2072,828,37757
+P0078,2023-05-18,chest pressure,chest pain,costochondritis,"physical exam, pain management",2,uninsured,3128,3128,88277
+P0079,2023-07-12,severe back pain,back pain,lumbar strain,"pain management, physical therapy referral",2,medicaid,1744,697,15070
+P0080,2023-06-06,"sweating, high temperature",fever,urinary tract infection,"urinalysis, urine culture, IV antibiotics",7,medicare,2877,1438,86164
+P0081,2024-01-14,"severe abdominal pain, stomach cramps",abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",2,medicaid,13811,5524,79608
+P0082,2023-08-01,"radiating pain to left arm, crushing chest pain",chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",9,uninsured,5252,5252,85295
+P0083,2024-03-19,"anaphylaxis, swelling, itching",allergic reaction,food allergy,"antihistamine administration, education",5,medicaid,2494,997,20883
+P0084,2025-03-02,"inability to move affected area, swelling",broken bone,fracture - stress,"X-ray, MRI, casting, pain management",8,uninsured,4327,4327,98682
+P0085,2024-11-29,chest tightness,chest pain,GERD,"medication administration, counseling",8,medicaid,2549,1019,86317
+P0086,2024-11-15,"inability to move affected area, severe pain",broken bone,fracture - compression,"X-ray, pain management, bracing",8,private,3342,2339,28783
+P0087,2023-10-08,"puncture wound, gash",laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",3,uninsured,5157,5157,76682
+P0088,2023-07-02,"chills, sweating",fever,influenza,"influenza test, IV fluids, antiviral medication",6,medicare,2543,1271,73689
+P0089,2023-05-30,"bleeding wound, deep cut",laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",7,medicaid,3997,1598,53607
+P0090,2024-04-09,"chills, sweating, high temperature",fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",2,uninsured,2458,2458,87737
+P0091,2023-10-10,severe headache,headache,cluster headache,"oxygen therapy, pain management",3,medicaid,2425,970,70023
+P0092,2024-09-06,"throbbing head pain, worst headache of life",headache,tension headache,"pain management, physical exam",8,medicare,1953,976,65994
+P0093,2024-03-04,"deep cut, gash",laceration,wound requiring sutures,"wound cleaning, suturing, tetanus shot",6,uninsured,2604,2604,98729
+P0094,2023-10-28,"severe pain, deformity",broken bone,fracture - compression,"X-ray, pain management, bracing",6,uninsured,2963,2963,47528
+P0095,2024-04-02,"severe pain, deformity, swelling",broken bone,fracture - compression,"X-ray, pain management, bracing",1,medicare,3409,1704,12793
+P0096,2025-02-12,"sweating, high temperature",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",7,private,4836,3385,84711
+P0097,2023-04-28,swelling,allergic reaction,medication reaction,supportive care,10,private,2588,1811,79127
+P0098,2023-10-19,"loss of balance, fainting",dizziness,inner ear infection,"medication administration, balance testing",1,private,2566,1796,88448
+P0099,2024-12-20,"fainting, vertigo, lightheadedness",dizziness,orthostatic hypotension,"IV fluids, medication adjustment",9,medicaid,2688,1075,41884
+P0100,2023-11-26,"worst headache of life, migraine",headache,meningitis,"lumbar puncture, blood cultures, IV antibiotics",6,private,3760,2632,17690
+P0101,2024-07-26,"gash, deep cut",laceration,wound requiring sutures,"wound cleaning, suturing, tetanus shot",5,medicaid,3290,1316,68405
+P0102,2023-08-24,"hives, anaphylaxis",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",6,medicaid,2354,941,14992
+P0103,2024-12-12,"high temperature, fever of 102+",fever,influenza,"influenza test, IV fluids, antiviral medication",10,medicare,2687,1343,29277
+P0104,2024-01-01,"fainting, loss of balance",dizziness,orthostatic hypotension,"IV fluids, medication adjustment",4,medicare,2135,1067,58916
+P0105,2023-12-27,worst headache of life,headache,meningitis,"lumbar puncture, blood cultures, IV antibiotics",4,medicare,3463,1731,52223
+P0106,2024-07-26,"swelling, hives",allergic reaction,food allergy,"antihistamine administration, education",8,private,3123,2186,59698
+P0107,2024-11-21,abdominal tenderness,abdominal pain,pancreatitis,"CT scan, blood tests, IV fluids, pain management",9,uninsured,5767,5767,92502
+P0108,2024-12-16,"abdominal tenderness, stomach cramps",abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",3,medicare,18611,9305,72881
+P0109,2024-12-27,"difficulty moving, muscle spasms, severe back pain",back pain,kidney infection,"urinalysis, IV antibiotics, pain management",3,medicaid,1736,694,30508
+P0110,2023-08-30,puncture wound,laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",4,medicare,2374,1187,13688
+P0111,2023-06-12,"chest pressure, radiating pain to left arm, chest tightness",chest pain,angina,"EKG, stress test, medication administration",9,medicare,3069,1534,83226
+P0112,2023-06-05,stomach cramps,abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",6,private,12718,8902,80213
+P0113,2024-07-27,"shortness of breath, wheezing, unable to catch breath",difficulty breathing,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",7,private,4291,3003,77604
+P0114,2023-05-24,"vertigo, loss of balance, lightheadedness",dizziness,vertigo,"medication administration, head maneuvers",9,medicare,1778,889,89184
+P0115,2023-12-31,"anaphylaxis, itching, hives",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",7,medicare,2201,1100,70144
+P0116,2024-03-08,inability to move affected area,broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",7,private,9025,6317,44623
+P0117,2024-12-25,high temperature,fever,influenza,"influenza test, IV fluids, antiviral medication",9,private,2561,1792,14826
+P0118,2023-10-17,anaphylaxis,allergic reaction,mild allergic reaction,"antihistamine administration, observation",10,medicare,1207,603,69101
+P0119,2024-10-21,swelling,broken bone,fracture - stress,"X-ray, MRI, casting, pain management",1,medicaid,6648,2659,49114
+P0120,2024-01-20,chills,fever,urinary tract infection,"urinalysis, urine culture, IV antibiotics",8,uninsured,1751,1751,85998
+P0121,2024-01-20,"stomach cramps, severe abdominal pain",abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",6,medicare,20395,10197,88247
+P0122,2024-12-02,"lightheadedness, loss of balance, fainting",dizziness,inner ear infection,"medication administration, balance testing",2,uninsured,1543,1543,68550
+P0123,2025-02-28,"difficulty moving, severe back pain, muscle spasms",back pain,sciatica,"pain management, steroid injection",1,medicare,2010,1005,26578
+P0124,2023-08-19,crushing chest pain,chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",8,uninsured,5329,5329,18554
+P0125,2023-12-20,"bleeding wound, gash, puncture wound",laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",6,medicaid,2647,1058,27476
+P0126,2024-03-07,"puncture wound, deep cut",laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",7,medicare,6100,3050,25164
+P0127,2024-03-04,severe back pain,back pain,lumbar strain,"pain management, physical therapy referral",9,medicare,2128,1064,78920
+P0128,2023-10-09,"radiating pain, difficulty moving",back pain,lumbar strain,"pain management, physical therapy referral",2,medicaid,1308,523,86508
+P0129,2023-04-14,"inability to move affected area, severe pain, swelling",broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",10,medicare,9681,4840,32611
+P0130,2023-12-27,"sweating, high temperature, fever of 102+",fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",5,medicaid,3581,1432,12991
+P0131,2024-10-02,fainting,dizziness,stroke,"CT scan, MRI, thrombolytic therapy, neurology consult",8,private,14665,10265,39161
+P0132,2024-12-12,"sweating, chills, fever of 102+",fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",8,medicare,2505,1252,91051
+P0133,2024-04-22,radiating pain to left arm,chest pain,heart attack,"EKG, troponin test, cardiac catheterization, stent placement",10,uninsured,35627,35627,32493
+P0134,2023-04-03,"crushing chest pain, radiating pain to left arm",chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",8,private,7519,5263,38059
+P0135,2024-01-14,chest tightness,chest pain,heart attack,"EKG, troponin test, cardiac catheterization, stent placement",6,medicaid,36310,14524,77177
+P0136,2024-12-16,"fever of 102+, high temperature, sweating",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",1,private,3413,2389,36518
+P0137,2024-11-13,"difficulty moving, radiating pain, muscle spasms",back pain,herniated disc,"MRI, pain management, neurosurgery consult",5,uninsured,5519,5519,67144
+P0138,2024-05-26,"severe pain, deformity, swelling",broken bone,fracture - simple,"X-ray, casting, pain management",9,uninsured,3210,3210,53701
+P0139,2023-06-25,respiratory distress,difficulty breathing,COPD,"pulmonary function tests, steroids, oxygen therapy",8,medicaid,2253,901,64971
+P0140,2024-04-26,"gash, deep cut, puncture wound",laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",10,medicare,5209,2604,33028
+P0141,2023-10-07,lower right quadrant pain,abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",1,medicare,15425,7712,74284
+P0142,2024-08-01,"lower right quadrant pain, stomach cramps, severe abdominal pain",abdominal pain,gastritis,"endoscopy, H. pylori test, medication administration",6,private,4569,3198,56900
+P0143,2023-04-03,respiratory distress,difficulty breathing,COPD,"pulmonary function tests, steroids, oxygen therapy",10,medicaid,2574,1029,24216
+P0144,2024-09-06,"lower right quadrant pain, abdominal tenderness, severe abdominal pain",abdominal pain,gastritis,"endoscopy, H. pylori test, medication administration",2,medicaid,3717,1486,13910
+P0145,2024-03-18,vertigo,dizziness,vertigo,"medication administration, head maneuvers",6,uninsured,1769,1769,40532
+P0146,2023-09-30,hives,allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",2,uninsured,2510,2510,17738
+P0147,2023-09-14,"severe headache, worst headache of life, migraine",headache,tension headache,"pain management, physical exam",3,medicaid,1616,646,54047
+P0148,2023-07-24,"severe pain, deformity",broken bone,fracture - simple,"X-ray, casting, pain management",6,uninsured,2602,2602,82580
+P0149,2023-08-18,"gash, bleeding wound",laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",7,private,5203,3642,44073
+P0150,2023-09-19,"radiating pain, severe back pain, difficulty moving",back pain,sciatica,"pain management, steroid injection",9,medicare,2436,1218,44935
+P0151,2025-02-28,"fever of 102+, sweating",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",1,medicare,4008,2004,85285
+P0152,2023-12-16,"swelling, itching",allergic reaction,mild allergic reaction,"antihistamine administration, observation",6,medicaid,1705,682,39201
+P0153,2024-06-24,"vertigo, fainting, loss of balance",dizziness,orthostatic hypotension,"IV fluids, medication adjustment",10,medicare,3615,1807,81990
+P0154,2024-12-27,"radiating pain to left arm, crushing chest pain",chest pain,costochondritis,"physical exam, pain management",2,medicare,2592,1296,20894
+P0155,2024-05-07,"high temperature, fever of 102+",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",6,uninsured,3551,3551,99109
+P0156,2023-08-28,worst headache of life,headache,migraine,"pain management, IV fluids, medication administration",3,private,2427,1698,38149
+P0157,2023-07-29,"crushing chest pain, chest tightness",chest pain,costochondritis,"physical exam, pain management",6,medicare,1306,653,25151
+P0158,2024-12-14,"abdominal tenderness, lower right quadrant pain",abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",3,uninsured,23325,23325,24458
+P0159,2023-06-02,lightheadedness,dizziness,stroke,"CT scan, MRI, thrombolytic therapy, neurology consult",4,private,21340,14937,19206
+P0160,2024-02-18,"swelling, hives, anaphylaxis",allergic reaction,mild allergic reaction,"antihistamine administration, observation",9,uninsured,2592,2592,55073
+P0161,2024-08-17,"chest tightness, crushing chest pain, chest pressure",chest pain,heart attack,"EKG, troponin test, cardiac catheterization, stent placement",2,medicaid,37760,15104,46653
+P0162,2024-04-24,"hives, itching, swelling",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",7,private,2049,1434,68990
+P0163,2024-04-23,deep cut,laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",8,medicare,2942,1471,96226
+P0164,2023-09-27,bleeding wound,laceration,wound requiring sutures,"wound cleaning, suturing, tetanus shot",9,medicaid,2251,900,90415
+P0165,2023-11-13,"itching, swelling, hives",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",2,private,2915,2040,97764
+P0166,2024-02-22,"lower right quadrant pain, severe abdominal pain",abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",1,medicare,11454,5727,34867
+P0167,2023-10-21,severe headache,headache,cluster headache,"oxygen therapy, pain management",5,medicaid,1241,496,27210
+P0168,2024-02-21,"gash, deep cut, bleeding wound",laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",5,uninsured,4431,4431,42683
+P0169,2024-08-16,severe headache,headache,intracranial hemorrhage,"CT scan, MRI, neurosurgery consult",1,private,7966,5576,80759
+P0170,2023-09-30,"severe headache, worst headache of life, migraine",headache,migraine,"pain management, IV fluids, medication administration",1,medicare,1901,950,13446
+P0171,2024-09-22,"chills, fever of 102+, high temperature",fever,urinary tract infection,"urinalysis, urine culture, IV antibiotics",3,private,2170,1519,47894
+P0172,2024-10-25,"muscle spasms, radiating pain, difficulty moving",back pain,spinal stenosis,"MRI, pain management, neurosurgery consult",6,uninsured,5083,5083,42542
+P0173,2024-09-28,"lightheadedness, fainting, loss of balance",dizziness,orthostatic hypotension,"IV fluids, medication adjustment",5,private,2238,1566,19541
+P0174,2023-06-29,respiratory distress,difficulty breathing,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",1,uninsured,2736,2736,29492
+P0175,2023-09-16,"puncture wound, deep cut, gash",laceration,wound requiring sutures,"wound cleaning, suturing, tetanus shot",10,medicaid,2192,876,56377
+P0176,2023-05-25,"stomach cramps, lower right quadrant pain",abdominal pain,diverticulitis,"CT scan, blood tests, IV antibiotics",8,medicaid,6041,2416,66416
+P0177,2024-11-28,"severe abdominal pain, abdominal tenderness",abdominal pain,pancreatitis,"CT scan, blood tests, IV fluids, pain management",1,uninsured,6209,6209,68662
+P0178,2024-03-17,"abdominal tenderness, severe abdominal pain",abdominal pain,pancreatitis,"CT scan, blood tests, IV fluids, pain management",2,private,5663,3964,69104
+P0179,2023-05-31,"severe abdominal pain, stomach cramps",abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",7,uninsured,11882,11882,61478
+P0180,2024-12-21,abdominal tenderness,abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",5,medicare,17825,8912,60769
+P0181,2023-03-29,"inability to move affected area, severe pain, swelling",broken bone,fracture - simple,"X-ray, casting, pain management",8,medicaid,3577,1430,75158
+P0182,2023-05-28,"anaphylaxis, itching, hives",allergic reaction,mild allergic reaction,"antihistamine administration, observation",4,uninsured,2337,2337,34036
+P0183,2023-12-12,"throbbing head pain, severe headache, migraine",headache,tension headache,"pain management, physical exam",3,medicaid,1763,705,45128
+P0184,2023-12-03,muscle spasms,back pain,sciatica,"pain management, steroid injection",6,medicaid,2260,904,34383
+P0185,2024-01-03,"severe back pain, difficulty moving",back pain,lumbar strain,"pain management, physical therapy referral",4,uninsured,2900,2900,83255
+P0186,2024-05-21,"loss of balance, fainting",dizziness,orthostatic hypotension,"IV fluids, medication adjustment",5,private,2864,2004,40982
+P0187,2025-01-29,"migraine, throbbing head pain, severe headache",headache,cluster headache,"oxygen therapy, pain management",10,uninsured,1256,1256,61006
+P0188,2023-05-20,"chest pressure, chest tightness",chest pain,heart attack,"EKG, troponin test, cardiac catheterization, stent placement",8,uninsured,33751,33751,53988
+P0189,2023-07-19,"radiating pain to left arm, chest tightness",chest pain,GERD,"medication administration, counseling",8,medicaid,1488,595,94735
+P0190,2023-07-26,"crushing chest pain, chest pressure, radiating pain to left arm",chest pain,GERD,"medication administration, counseling",6,medicare,1474,737,64811
+P0191,2023-06-17,deformity,broken bone,fracture - simple,"X-ray, casting, pain management",1,private,3139,2197,53789
+P0192,2025-01-24,"swelling, itching, anaphylaxis",allergic reaction,mild allergic reaction,"antihistamine administration, observation",5,private,2691,1883,42021
+P0193,2023-07-10,"radiating pain, severe back pain, muscle spasms",back pain,lumbar strain,"pain management, physical therapy referral",8,uninsured,1541,1541,52567
+P0194,2024-04-12,"inability to move affected area, swelling",broken bone,fracture - stress,"X-ray, MRI, casting, pain management",5,medicare,4895,2447,88234
+P0195,2024-07-10,"lightheadedness, loss of balance, vertigo",dizziness,orthostatic hypotension,"IV fluids, medication adjustment",8,medicaid,2776,1110,67245
+P0196,2024-05-22,deep cut,laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",5,private,6335,4434,14870
+P0197,2024-03-06,"lower right quadrant pain, severe abdominal pain",abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",1,uninsured,12558,12558,44669
+P0198,2024-10-28,"deep cut, puncture wound",laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",5,private,4344,3040,73832
+P0199,2023-09-25,lightheadedness,dizziness,stroke,"CT scan, MRI, thrombolytic therapy, neurology consult",5,private,16654,11657,83277
+P0200,2023-05-16,"chills, sweating",fever,influenza,"influenza test, IV fluids, antiviral medication",8,medicare,2123,1061,84720
+P0201,2023-08-05,"severe back pain, radiating pain",back pain,sciatica,"pain management, steroid injection",8,medicaid,2803,1121,85896
+P0202,2024-04-20,deep cut,laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",8,medicaid,3038,1215,29040
+P0203,2024-08-12,lower right quadrant pain,abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",9,medicare,14957,7478,24610
+P0204,2024-03-10,fainting,dizziness,orthostatic hypotension,"IV fluids, medication adjustment",6,medicare,2392,1196,36313
+P0205,2024-08-30,swelling,allergic reaction,food allergy,"antihistamine administration, education",10,medicare,2706,1353,48819
+P0206,2024-10-21,"fainting, loss of balance",dizziness,inner ear infection,"medication administration, balance testing",5,medicare,2986,1493,47646
+P0207,2024-10-07,"swelling, itching",allergic reaction,medication reaction,supportive care,3,private,1504,1052,41338
+P0208,2023-09-27,"fever of 102+, sweating, chills",fever,influenza,"influenza test, IV fluids, antiviral medication",5,medicare,3104,1552,94135
+P0209,2024-04-08,"severe abdominal pain, abdominal tenderness, lower right quadrant pain",abdominal pain,pancreatitis,"CT scan, blood tests, IV fluids, pain management",7,medicaid,5479,2191,85911
+P0210,2023-04-13,stomach cramps,abdominal pain,pancreatitis,"CT scan, blood tests, IV fluids, pain management",8,uninsured,6554,6554,10655
+P0211,2023-11-09,"shortness of breath, unable to catch breath, wheezing",difficulty breathing,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",7,medicaid,7257,2902,46592
+P0212,2025-02-08,"fainting, vertigo, lightheadedness",dizziness,orthostatic hypotension,"IV fluids, medication adjustment",6,medicare,1947,973,11016
+P0213,2024-03-21,unable to catch breath,difficulty breathing,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",7,medicare,3177,1588,14135
+P0214,2025-02-28,"unable to catch breath, respiratory distress",difficulty breathing,COPD,"pulmonary function tests, steroids, oxygen therapy",5,private,3270,2289,95459
+P0215,2023-05-16,"radiating pain, severe back pain, muscle spasms",back pain,spinal stenosis,"MRI, pain management, neurosurgery consult",3,medicaid,5437,2174,66837
+P0216,2025-02-16,"puncture wound, deep cut",laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",7,medicaid,1906,762,54928
+P0217,2024-01-13,wheezing,difficulty breathing,COPD,"pulmonary function tests, steroids, oxygen therapy",9,private,2814,1969,14647
+P0218,2025-01-13,"difficulty moving, radiating pain, muscle spasms",back pain,herniated disc,"MRI, pain management, neurosurgery consult",1,uninsured,5010,5010,62112
+P0219,2023-09-03,severe abdominal pain,abdominal pain,pancreatitis,"CT scan, blood tests, IV fluids, pain management",8,private,7622,5335,30212
+P0220,2023-10-12,"wheezing, unable to catch breath",difficulty breathing,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",2,uninsured,5357,5357,38137
+P0221,2023-08-21,"deep cut, bleeding wound",laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",9,medicare,6427,3213,90979
+P0222,2023-05-27,"deep cut, puncture wound, gash",laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",8,medicaid,3610,1444,19711
+P0223,2023-09-21,"sweating, chills, high temperature",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",4,medicaid,3508,1403,52899
+P0224,2024-06-28,"muscle spasms, difficulty moving, severe back pain",back pain,lumbar strain,"pain management, physical therapy referral",5,private,1192,834,22080
+P0225,2024-12-17,"severe back pain, difficulty moving",back pain,herniated disc,"MRI, pain management, neurosurgery consult",9,private,5157,3609,90431
+P0226,2024-11-17,sweating,fever,influenza,"influenza test, IV fluids, antiviral medication",8,medicaid,2445,978,12390
+P0227,2024-07-14,"worst headache of life, migraine, severe headache",headache,tension headache,"pain management, physical exam",3,private,1832,1282,27579
+P0228,2023-08-30,"worst headache of life, throbbing head pain, migraine",headache,migraine,"pain management, IV fluids, medication administration",6,uninsured,1650,1650,95762
+P0229,2023-09-01,"itching, swelling, anaphylaxis",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",6,uninsured,2181,2181,26146
+P0230,2024-09-23,bleeding wound,laceration,wound requiring sutures,"wound cleaning, suturing, tetanus shot",3,medicare,3733,1866,46154
+P0231,2024-10-26,"swelling, hives",allergic reaction,medication reaction,supportive care,7,medicare,2465,1232,36974
+P0232,2024-04-11,sweating,fever,influenza,"influenza test, IV fluids, antiviral medication",5,private,3694,2585,15857
+P0233,2025-02-26,"shortness of breath, respiratory distress",difficulty breathing,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",1,private,3113,2179,43893
+P0234,2024-11-06,"shortness of breath, unable to catch breath, wheezing",difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",9,private,2438,1706,38325
+P0235,2023-05-07,"hives, itching, swelling",allergic reaction,mild allergic reaction,"antihistamine administration, observation",3,medicare,2873,1436,41828
+P0236,2024-07-07,"deep cut, gash",laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",9,medicare,3734,1867,92883
+P0237,2024-04-17,"crushing chest pain, chest pressure",chest pain,GERD,"medication administration, counseling",8,uninsured,2810,2810,88702
+P0238,2023-05-06,"crushing chest pain, chest pressure, radiating pain to left arm",chest pain,costochondritis,"physical exam, pain management",9,private,2743,1920,25000
+P0239,2023-06-12,"swelling, hives, itching",allergic reaction,food allergy,"antihistamine administration, education",2,medicaid,3041,1216,24998
+P0240,2025-02-18,fainting,dizziness,inner ear infection,"medication administration, balance testing",10,medicare,1676,838,49410
+P0241,2023-08-15,"chest tightness, radiating pain to left arm, chest pressure",chest pain,angina,"EKG, stress test, medication administration",3,uninsured,2431,2431,16672
+P0242,2024-04-26,crushing chest pain,chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",10,medicare,6474,3237,49219
+P0243,2025-02-10,"severe abdominal pain, lower right quadrant pain",abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",8,uninsured,15216,15216,37341
+P0244,2024-01-21,"deep cut, bleeding wound",laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",1,medicare,5249,2624,91937
+P0245,2023-10-08,"lower right quadrant pain, stomach cramps",abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",2,medicare,14560,7280,34362
+P0246,2024-12-25,"lower right quadrant pain, stomach cramps",abdominal pain,diverticulitis,"CT scan, blood tests, IV antibiotics",2,uninsured,7606,7606,66177
+P0247,2023-04-14,radiating pain to left arm,chest pain,angina,"EKG, stress test, medication administration",4,medicaid,4252,1700,87984
+P0248,2024-06-11,migraine,headache,intracranial hemorrhage,"CT scan, MRI, neurosurgery consult",1,private,8277,5793,15617
+P0249,2024-09-24,migraine,headache,meningitis,"lumbar puncture, blood cultures, IV antibiotics",5,medicaid,4436,1774,25565
+P0250,2025-02-17,"vertigo, fainting",dizziness,vertigo,"medication administration, head maneuvers",7,uninsured,2531,2531,30820
+P0251,2024-05-19,radiating pain,back pain,sciatica,"pain management, steroid injection",7,medicaid,3067,1226,56429
+P0252,2023-10-12,"worst headache of life, migraine, throbbing head pain",headache,cluster headache,"oxygen therapy, pain management",9,private,1317,921,76403
+P0253,2023-11-28,"gash, puncture wound, deep cut",laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",5,medicare,3102,1551,64955
+P0254,2023-04-07,"respiratory distress, wheezing, shortness of breath",difficulty breathing,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",9,medicare,6412,3206,46371
+P0255,2024-11-17,deformity,broken bone,fracture - compression,"X-ray, pain management, bracing",3,medicaid,2710,1084,78058
+P0256,2024-07-30,"itching, swelling, hives",allergic reaction,mild allergic reaction,"antihistamine administration, observation",9,medicaid,1841,736,92706
+P0257,2024-11-21,lower right quadrant pain,abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",9,uninsured,10866,10866,40716
+P0258,2024-06-04,"vertigo, lightheadedness",dizziness,TIA,"CT scan, MRI, carotid ultrasound, neurology consult",9,private,6592,4614,55804
+P0259,2023-05-31,"fever of 102+, chills",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",8,medicaid,3637,1454,63589
+P0260,2024-11-19,radiating pain to left arm,chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",2,medicare,6273,3136,24906
+P0261,2024-03-28,deep cut,laceration,wound requiring sutures,"wound cleaning, suturing, tetanus shot",6,medicare,2912,1456,75902
+P0262,2025-01-28,"itching, hives, anaphylaxis",allergic reaction,food allergy,"antihistamine administration, education",2,private,1667,1166,34748
+P0263,2023-04-02,unable to catch breath,difficulty breathing,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",2,private,2239,1567,79642
+P0264,2024-12-12,sweating,fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",7,uninsured,1839,1839,16139
+P0265,2024-10-13,"radiating pain to left arm, chest pressure, chest tightness",chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",10,private,6083,4258,34597
+P0266,2024-04-14,crushing chest pain,chest pain,angina,"EKG, stress test, medication administration",9,medicare,4413,2206,35251
+P0267,2023-08-23,"wheezing, shortness of breath",difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",7,private,3372,2360,25042
+P0268,2023-12-04,"worst headache of life, severe headache",headache,cluster headache,"oxygen therapy, pain management",2,private,1772,1240,70509
+P0269,2024-02-08,fever of 102+,fever,urinary tract infection,"urinalysis, urine culture, IV antibiotics",9,private,2627,1838,15794
+P0270,2025-01-31,"puncture wound, deep cut, gash",laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",9,private,5673,3971,29337
+P0271,2023-07-13,"lightheadedness, fainting",dizziness,stroke,"CT scan, MRI, thrombolytic therapy, neurology consult",5,medicare,14621,7310,97410
+P0272,2023-07-08,swelling,allergic reaction,food allergy,"antihistamine administration, education",9,medicare,1271,635,15889
+P0273,2023-08-01,"deformity, severe pain, inability to move affected area",broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",2,medicare,7303,3651,23195
+P0274,2023-05-19,"shortness of breath, respiratory distress",difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",6,private,1885,1319,77169
+P0275,2023-11-20,severe abdominal pain,abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",5,medicaid,14042,5616,37927
+P0276,2024-04-24,"severe back pain, radiating pain",back pain,spinal stenosis,"MRI, pain management, neurosurgery consult",8,medicare,6220,3110,58233
+P0277,2023-12-03,"severe abdominal pain, abdominal tenderness, lower right quadrant pain",abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",8,uninsured,16790,16790,93389
+P0278,2023-07-05,itching,allergic reaction,mild allergic reaction,"antihistamine administration, observation",9,private,1604,1122,16247
+P0279,2024-09-08,"lower right quadrant pain, severe abdominal pain, stomach cramps",abdominal pain,pancreatitis,"CT scan, blood tests, IV fluids, pain management",7,uninsured,5588,5588,51555
+P0280,2024-11-18,radiating pain,back pain,spinal stenosis,"MRI, pain management, neurosurgery consult",1,medicare,5963,2981,24539
+P0281,2024-06-05,"respiratory distress, unable to catch breath, shortness of breath",difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",1,medicare,3198,1599,83013
+P0282,2024-09-30,"stomach cramps, lower right quadrant pain, severe abdominal pain",abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",7,uninsured,16110,16110,36004
+P0283,2025-03-08,"stomach cramps, abdominal tenderness, severe abdominal pain",abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",10,private,10685,7479,86044
+P0284,2024-10-24,"severe back pain, difficulty moving",back pain,lumbar strain,"pain management, physical therapy referral",1,medicare,3100,1550,26213
+P0285,2025-03-02,"wheezing, respiratory distress",difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",3,medicare,2664,1332,34844
+P0286,2023-09-06,"sweating, chills, high temperature",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",10,medicare,3269,1634,57555
+P0287,2023-06-30,"puncture wound, gash, deep cut",laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",4,private,3156,2209,85032
+P0288,2025-03-16,abdominal tenderness,abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",4,uninsured,16555,16555,92015
+P0289,2023-07-07,"chest tightness, crushing chest pain, chest pressure",chest pain,GERD,"medication administration, counseling",10,medicare,1434,717,45276
+P0290,2024-10-05,"chest pressure, chest tightness",chest pain,costochondritis,"physical exam, pain management",4,uninsured,3565,3565,89554
+P0291,2024-06-14,"hives, swelling",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",3,private,2462,1723,61702
+P0292,2024-12-14,"lightheadedness, fainting",dizziness,inner ear infection,"medication administration, balance testing",10,uninsured,2182,2182,72794
+P0293,2023-07-03,"inability to move affected area, severe pain",broken bone,fracture - simple,"X-ray, casting, pain management",3,medicaid,3066,1226,92226
+P0294,2024-06-20,"throbbing head pain, severe headache",headache,tension headache,"pain management, physical exam",10,medicare,3102,1551,64761
+P0295,2023-07-09,severe back pain,back pain,kidney infection,"urinalysis, IV antibiotics, pain management",6,medicare,3837,1918,43796
+P0296,2024-08-11,severe abdominal pain,abdominal pain,pancreatitis,"CT scan, blood tests, IV fluids, pain management",9,medicaid,7209,2883,74053
+P0297,2024-05-18,"fever of 102+, high temperature, chills",fever,influenza,"influenza test, IV fluids, antiviral medication",2,uninsured,1959,1959,44769
+P0298,2024-05-26,fever of 102+,fever,influenza,"influenza test, IV fluids, antiviral medication",3,uninsured,1843,1843,42392
+P0299,2024-05-21,"severe headache, migraine, worst headache of life",headache,tension headache,"pain management, physical exam",5,medicaid,2698,1079,94294
+P0300,2025-01-19,"severe back pain, difficulty moving, muscle spasms",back pain,lumbar strain,"pain management, physical therapy referral",6,uninsured,1579,1579,67248
+P0301,2023-09-20,chills,fever,influenza,"influenza test, IV fluids, antiviral medication",2,medicare,1411,705,69191
+P0302,2024-07-24,inability to move affected area,broken bone,fracture - stress,"X-ray, MRI, casting, pain management",8,uninsured,5548,5548,44935
+P0303,2024-12-16,"unable to catch breath, wheezing, respiratory distress",difficulty breathing,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",4,medicare,2229,1114,44152
+P0304,2025-02-05,"deformity, swelling",broken bone,fracture - simple,"X-ray, casting, pain management",6,uninsured,2568,2568,32902
+P0305,2023-11-22,"severe pain, deformity",broken bone,fracture - stress,"X-ray, MRI, casting, pain management",4,private,4650,3255,96952
+P0306,2023-06-24,"worst headache of life, severe headache",headache,meningitis,"lumbar puncture, blood cultures, IV antibiotics",5,private,4349,3044,65281
+P0307,2024-10-13,"stomach cramps, abdominal tenderness, severe abdominal pain",abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",8,private,14353,10047,43014
+P0308,2024-09-28,itching,allergic reaction,medication reaction,supportive care,1,uninsured,2448,2448,73856
+P0309,2024-05-12,"inability to move affected area, swelling, deformity",broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",4,medicare,8143,4071,19767
+P0310,2024-09-10,stomach cramps,abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",9,medicare,17406,8703,94785
+P0311,2023-08-06,radiating pain,back pain,sciatica,"pain management, steroid injection",4,medicaid,2448,979,65729
+P0312,2025-02-02,"severe back pain, muscle spasms, difficulty moving",back pain,herniated disc,"MRI, pain management, neurosurgery consult",7,medicaid,4459,1783,16753
+P0313,2025-01-14,"chest tightness, radiating pain to left arm, chest pressure",chest pain,heart attack,"EKG, troponin test, cardiac catheterization, stent placement",8,medicaid,37223,14889,13651
+P0314,2023-08-11,"crushing chest pain, radiating pain to left arm, chest pressure",chest pain,GERD,"medication administration, counseling",2,medicaid,2306,922,77757
+P0315,2023-04-26,"itching, swelling, anaphylaxis",allergic reaction,mild allergic reaction,"antihistamine administration, observation",8,private,1990,1393,48391
+P0316,2024-03-27,"deep cut, puncture wound",laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",2,private,3737,2615,77059
+P0317,2025-01-11,"migraine, severe headache",headache,tension headache,"pain management, physical exam",5,medicaid,2386,954,13417
+P0318,2024-02-08,"chest tightness, radiating pain to left arm, chest pressure",chest pain,GERD,"medication administration, counseling",5,private,2071,1449,18856
+P0319,2023-10-26,"lower right quadrant pain, stomach cramps, severe abdominal pain",abdominal pain,diverticulitis,"CT scan, blood tests, IV antibiotics",6,medicare,5860,2930,59211
+P0320,2024-10-06,"migraine, severe headache",headache,cluster headache,"oxygen therapy, pain management",8,uninsured,3149,3149,65612
+P0321,2023-08-20,"gash, bleeding wound, puncture wound",laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",2,uninsured,3275,3275,71764
+P0322,2025-01-16,"wheezing, shortness of breath, unable to catch breath",difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",9,medicare,1902,951,86599
+P0323,2024-06-13,"severe pain, swelling",broken bone,fracture - stress,"X-ray, MRI, casting, pain management",6,medicare,6685,3342,50061
+P0324,2024-08-07,"high temperature, sweating, fever of 102+",fever,urinary tract infection,"urinalysis, urine culture, IV antibiotics",6,medicaid,2670,1068,30160
+P0325,2024-07-29,severe abdominal pain,abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",2,medicare,16404,8202,51187
+P0326,2024-01-19,"wheezing, shortness of breath, respiratory distress",difficulty breathing,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",1,private,5758,4030,59873
+P0327,2024-06-17,"crushing chest pain, radiating pain to left arm, chest pressure",chest pain,GERD,"medication administration, counseling",2,private,2901,2030,37451
+P0328,2024-07-18,"lightheadedness, fainting",dizziness,orthostatic hypotension,"IV fluids, medication adjustment",9,private,1535,1074,36296
+P0329,2024-06-23,"stomach cramps, lower right quadrant pain, abdominal tenderness",abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",3,private,12161,8512,99911
+P0330,2024-01-05,"sweating, high temperature, chills",fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",4,private,2578,1804,84624
+P0331,2024-01-18,"crushing chest pain, chest tightness, chest pressure",chest pain,angina,"EKG, stress test, medication administration",1,uninsured,2945,2945,24605
+P0332,2023-05-28,"difficulty moving, radiating pain, muscle spasms",back pain,sciatica,"pain management, steroid injection",8,medicare,3828,1914,41648
+P0333,2023-10-28,anaphylaxis,allergic reaction,food allergy,"antihistamine administration, education",2,private,1431,1001,12030
+P0334,2023-04-14,chest pressure,chest pain,costochondritis,"physical exam, pain management",3,uninsured,1928,1928,33413
+P0335,2023-10-15,"unable to catch breath, shortness of breath",difficulty breathing,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",10,uninsured,5479,5479,26574
+P0336,2024-06-12,"throbbing head pain, severe headache",headache,cluster headache,"oxygen therapy, pain management",9,uninsured,1304,1304,78438
+P0337,2023-07-29,"swelling, anaphylaxis",allergic reaction,medication reaction,supportive care,3,private,2675,1872,66243
+P0338,2024-10-09,severe pain,broken bone,fracture - simple,"X-ray, casting, pain management",7,private,2456,1719,83190
+P0339,2024-07-16,"chest tightness, crushing chest pain",chest pain,angina,"EKG, stress test, medication administration",8,private,2314,1619,62679
+P0340,2024-01-24,swelling,allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",7,private,3952,2766,62691
+P0341,2023-07-29,lower right quadrant pain,abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",2,medicare,22974,11487,53991
+P0342,2023-09-13,"lightheadedness, fainting",dizziness,orthostatic hypotension,"IV fluids, medication adjustment",6,private,1852,1296,45364
+P0343,2024-02-19,"deep cut, gash, puncture wound",laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",6,medicaid,2654,1061,88406
+P0344,2024-02-03,swelling,allergic reaction,medication reaction,supportive care,5,uninsured,2477,2477,42323
+P0345,2024-11-24,radiating pain,back pain,sciatica,"pain management, steroid injection",3,uninsured,2453,2453,74170
+P0346,2024-08-15,deep cut,laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",2,private,3980,2786,76896
+P0347,2023-10-06,sweating,fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",1,uninsured,3511,3511,33075
+P0348,2024-04-27,"wheezing, respiratory distress",difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",1,uninsured,2494,2494,82086
+P0349,2024-09-07,"radiating pain to left arm, chest pressure, crushing chest pain",chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",9,private,6064,4244,64200
+P0350,2023-06-27,"fever of 102+, sweating, chills",fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",2,medicare,3688,1844,58768
+P0351,2023-05-18,"radiating pain to left arm, chest tightness",chest pain,GERD,"medication administration, counseling",9,medicaid,2831,1132,34371
+P0352,2025-03-07,"severe headache, migraine, worst headache of life",headache,meningitis,"lumbar puncture, blood cultures, IV antibiotics",3,medicare,3832,1916,49737
+P0353,2024-09-22,stomach cramps,abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",4,medicaid,14392,5756,81718
+P0354,2023-10-26,lower right quadrant pain,abdominal pain,pancreatitis,"CT scan, blood tests, IV fluids, pain management",4,medicaid,5543,2217,20895
+P0355,2023-08-22,"unable to catch breath, shortness of breath, wheezing",difficulty breathing,COPD,"pulmonary function tests, steroids, oxygen therapy",2,medicaid,2511,1004,37911
+P0356,2024-01-16,"worst headache of life, throbbing head pain",headache,migraine,"pain management, IV fluids, medication administration",6,medicare,3494,1747,99898
+P0357,2024-07-28,anaphylaxis,allergic reaction,mild allergic reaction,"antihistamine administration, observation",9,medicare,1640,820,36290
+P0358,2024-05-20,"chest tightness, chest pressure, crushing chest pain",chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",3,medicaid,5458,2183,72174
+P0359,2024-03-13,"severe pain, swelling, deformity",broken bone,fracture - stress,"X-ray, MRI, casting, pain management",1,private,4210,2947,83330
+P0360,2023-06-22,"hives, swelling",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",4,medicaid,2459,983,26913
+P0361,2024-10-01,"hives, swelling",allergic reaction,mild allergic reaction,"antihistamine administration, observation",3,private,2426,1698,42875
+P0362,2024-07-01,deformity,broken bone,fracture - stress,"X-ray, MRI, casting, pain management",6,medicaid,5416,2166,94665
+P0363,2023-08-24,"anaphylaxis, swelling, hives",allergic reaction,medication reaction,supportive care,4,medicaid,2083,833,86487
+P0364,2023-12-28,"throbbing head pain, migraine, severe headache",headache,cluster headache,"oxygen therapy, pain management",1,medicaid,2334,933,90870
+P0365,2023-12-13,"high temperature, sweating, chills",fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",7,private,3051,2135,96102
+P0366,2023-05-13,"high temperature, sweating, fever of 102+",fever,urinary tract infection,"urinalysis, urine culture, IV antibiotics",5,medicare,2320,1160,11221
+P0367,2024-12-22,"severe back pain, muscle spasms",back pain,herniated disc,"MRI, pain management, neurosurgery consult",6,medicare,5778,2889,36543
+P0368,2025-02-08,fever of 102+,fever,influenza,"influenza test, IV fluids, antiviral medication",3,private,2256,1579,56422
+P0369,2023-04-14,high temperature,fever,sepsis,"blood cultures, IV antibiotics, IV fluids, vasopressors",10,private,5021,3514,10415
+P0370,2024-12-22,"itching, hives, anaphylaxis",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",2,private,2355,1648,96443
+P0371,2023-11-18,"abdominal tenderness, lower right quadrant pain, severe abdominal pain",abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",4,medicare,16523,8261,42991
+P0372,2024-02-24,"high temperature, chills, fever of 102+",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",6,uninsured,4192,4192,55780
+P0373,2023-10-22,"radiating pain, difficulty moving",back pain,kidney infection,"urinalysis, IV antibiotics, pain management",10,medicaid,3849,1539,33562
+P0374,2023-12-02,sweating,fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",2,medicaid,2811,1124,10866
+P0375,2023-08-22,"deformity, inability to move affected area",broken bone,fracture - simple,"X-ray, casting, pain management",6,medicaid,4809,1923,82363
+P0376,2024-06-03,inability to move affected area,broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",5,medicaid,7464,2985,90006
+P0377,2023-05-13,"vertigo, lightheadedness",dizziness,vertigo,"medication administration, head maneuvers",1,medicaid,1911,764,33906
+P0378,2024-12-16,muscle spasms,back pain,kidney infection,"urinalysis, IV antibiotics, pain management",4,medicare,2305,1152,52995
+P0379,2024-10-06,wheezing,difficulty breathing,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",9,medicare,2841,1420,82853
+P0380,2023-09-16,"respiratory distress, unable to catch breath, shortness of breath",difficulty breathing,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",5,uninsured,4758,4758,65610
+P0381,2023-05-16,vertigo,dizziness,inner ear infection,"medication administration, balance testing",2,uninsured,2854,2854,88763
+P0382,2023-12-05,severe back pain,back pain,lumbar strain,"pain management, physical therapy referral",4,medicaid,2938,1175,22182
+P0383,2024-10-15,"fever of 102+, chills, sweating",fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",3,medicaid,2161,864,33771
+P0384,2023-09-07,"difficulty moving, severe back pain",back pain,lumbar strain,"pain management, physical therapy referral",1,medicaid,1673,669,89713
+P0385,2023-03-29,"vertigo, lightheadedness, loss of balance",dizziness,TIA,"CT scan, MRI, carotid ultrasound, neurology consult",6,uninsured,9314,9314,96720
+P0386,2023-12-04,wheezing,difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",5,medicaid,3446,1378,84086
+P0387,2023-04-28,"itching, anaphylaxis, hives",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",9,private,2645,1851,64436
+P0388,2024-06-30,stomach cramps,abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",6,medicare,15306,7653,99057
+P0389,2024-11-26,"migraine, throbbing head pain, severe headache",headache,intracranial hemorrhage,"CT scan, MRI, neurosurgery consult",3,private,5784,4048,28405
+P0390,2023-09-15,high temperature,fever,sepsis,"blood cultures, IV antibiotics, IV fluids, vasopressors",6,uninsured,5063,5063,72008
+P0391,2024-09-22,"severe back pain, radiating pain",back pain,sciatica,"pain management, steroid injection",6,medicaid,2076,830,24321
+P0392,2025-01-19,"migraine, throbbing head pain, severe headache",headache,migraine,"pain management, IV fluids, medication administration",10,uninsured,2471,2471,47102
+P0393,2024-12-19,"high temperature, fever of 102+, sweating",fever,influenza,"influenza test, IV fluids, antiviral medication",5,uninsured,1899,1899,77194
+P0394,2024-12-07,"puncture wound, bleeding wound",laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",8,medicare,3533,1766,66754
+P0395,2024-12-25,"loss of balance, lightheadedness, vertigo",dizziness,inner ear infection,"medication administration, balance testing",6,medicare,1953,976,95872
+P0396,2023-09-19,"gash, bleeding wound, deep cut",laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",5,uninsured,3891,3891,44962
+P0397,2023-10-17,"chills, fever of 102+, sweating",fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",3,private,2332,1632,74955
+P0398,2023-06-22,"fever of 102+, high temperature",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",6,uninsured,4468,4468,50583
+P0399,2024-08-19,"vertigo, loss of balance, fainting",dizziness,vertigo,"medication administration, head maneuvers",3,medicare,1883,941,12185
+P0400,2024-07-29,"itching, anaphylaxis, hives",allergic reaction,mild allergic reaction,"antihistamine administration, observation",1,private,2098,1468,31144
+P0401,2023-05-01,"inability to move affected area, severe pain, deformity",broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",5,medicare,10971,5485,97803
+P0402,2024-07-18,"wheezing, shortness of breath",difficulty breathing,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",3,medicare,3361,1680,87065
+P0403,2024-07-15,"severe back pain, muscle spasms, difficulty moving",back pain,kidney infection,"urinalysis, IV antibiotics, pain management",5,medicaid,3419,1367,29611
+P0404,2024-04-08,"loss of balance, lightheadedness, fainting",dizziness,inner ear infection,"medication administration, balance testing",2,uninsured,1952,1952,90642
+P0405,2024-01-07,"deep cut, bleeding wound, gash",laceration,wound requiring sutures,"wound cleaning, suturing, tetanus shot",6,uninsured,3561,3561,59758
+P0406,2023-10-31,"radiating pain to left arm, chest tightness",chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",3,medicaid,6916,2766,56862
+P0407,2024-04-08,"swelling, itching, anaphylaxis",allergic reaction,medication reaction,supportive care,5,uninsured,2395,2395,84577
+P0408,2023-05-16,"severe headache, worst headache of life",headache,intracranial hemorrhage,"CT scan, MRI, neurosurgery consult",5,medicaid,7339,2935,28891
+P0409,2023-06-01,"respiratory distress, wheezing",difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",8,private,3135,2194,28404
+P0410,2024-09-18,"wheezing, respiratory distress, shortness of breath",difficulty breathing,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",10,uninsured,3246,3246,55881
+P0411,2024-01-15,"fever of 102+, high temperature, sweating",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",5,medicaid,3893,1557,76883
+P0412,2024-06-09,"fever of 102+, sweating",fever,influenza,"influenza test, IV fluids, antiviral medication",1,medicaid,1754,701,27972
+P0413,2023-04-05,muscle spasms,back pain,herniated disc,"MRI, pain management, neurosurgery consult",4,uninsured,5013,5013,13802
+P0414,2025-01-21,"itching, swelling",allergic reaction,mild allergic reaction,"antihistamine administration, observation",5,private,2918,2042,28137
+P0415,2024-10-18,"deformity, severe pain",broken bone,fracture - stress,"X-ray, MRI, casting, pain management",9,uninsured,7688,7688,23576
+P0416,2024-07-28,"deep cut, puncture wound",laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",8,private,6269,4388,52719
+P0417,2024-10-26,gash,laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",1,medicaid,3669,1467,59854
+P0418,2024-08-11,respiratory distress,difficulty breathing,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",7,uninsured,2768,2768,86852
+P0419,2023-06-28,anaphylaxis,allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",6,private,3406,2384,18351
+P0420,2024-09-07,"worst headache of life, severe headache",headache,tension headache,"pain management, physical exam",9,medicaid,2336,934,29698
+P0421,2024-06-16,"wheezing, respiratory distress",difficulty breathing,COPD,"pulmonary function tests, steroids, oxygen therapy",4,medicaid,2617,1046,39872
+P0422,2024-07-14,"vertigo, fainting",dizziness,stroke,"CT scan, MRI, thrombolytic therapy, neurology consult",5,medicaid,16586,6634,37013
+P0423,2024-11-09,"crushing chest pain, chest pressure",chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",4,uninsured,5807,5807,30664
+P0424,2025-01-06,worst headache of life,headache,cluster headache,"oxygen therapy, pain management",7,private,2424,1696,13612
+P0425,2023-11-22,"stomach cramps, severe abdominal pain",abdominal pain,diverticulitis,"CT scan, blood tests, IV antibiotics",3,uninsured,5974,5974,59297
+P0426,2024-07-26,"abdominal tenderness, lower right quadrant pain, stomach cramps",abdominal pain,diverticulitis,"CT scan, blood tests, IV antibiotics",8,uninsured,5719,5719,65872
+P0427,2024-01-14,"swelling, inability to move affected area",broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",5,private,9442,6609,93708
+P0428,2024-01-29,"lower right quadrant pain, abdominal tenderness",abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",7,medicaid,15116,6046,57739
+P0429,2024-04-17,"hives, anaphylaxis, swelling",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",4,uninsured,2928,2928,24475
+P0430,2023-11-19,"severe abdominal pain, stomach cramps, abdominal tenderness",abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",3,uninsured,18422,18422,84562
+P0431,2023-09-16,"throbbing head pain, migraine",headache,tension headache,"pain management, physical exam",1,medicare,2786,1393,24527
+P0432,2025-01-18,"lightheadedness, vertigo, loss of balance",dizziness,inner ear infection,"medication administration, balance testing",10,private,2671,1869,41782
+P0433,2023-05-06,inability to move affected area,broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",5,private,6698,4688,31557
+P0434,2025-03-20,"deformity, inability to move affected area",broken bone,fracture - compression,"X-ray, pain management, bracing",9,medicaid,3212,1284,85520
+P0435,2023-07-09,"severe headache, migraine",headache,tension headache,"pain management, physical exam",8,medicare,2732,1366,10232
+P0436,2023-11-01,"severe pain, deformity, swelling",broken bone,fracture - compression,"X-ray, pain management, bracing",10,medicaid,4345,1738,23675
+P0437,2025-02-22,"chest pressure, chest tightness, radiating pain to left arm",chest pain,angina,"EKG, stress test, medication administration",2,private,2767,1936,35033
+P0438,2024-10-03,"deformity, inability to move affected area, swelling",broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",3,private,7829,5480,53023
+P0439,2025-01-14,shortness of breath,difficulty breathing,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",4,uninsured,5367,5367,89792
+P0440,2023-05-23,"stomach cramps, severe abdominal pain",abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",8,uninsured,13347,13347,82019
+P0441,2024-09-15,"gash, bleeding wound, deep cut",laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",1,medicare,6714,3357,51841
+P0442,2023-06-11,chest tightness,chest pain,costochondritis,"physical exam, pain management",3,medicaid,1191,476,64613
+P0443,2024-04-19,deformity,broken bone,fracture - simple,"X-ray, casting, pain management",5,private,4085,2859,29442
+P0444,2023-04-26,"migraine, severe headache, throbbing head pain",headache,cluster headache,"oxygen therapy, pain management",7,medicare,2089,1044,87535
+P0445,2024-09-09,"stomach cramps, abdominal tenderness",abdominal pain,gallstones,"ultrasound, ERCP, cholecystectomy",6,private,15689,10982,72308
+P0446,2024-06-18,chills,fever,sepsis,"blood cultures, IV antibiotics, IV fluids, vasopressors",4,medicare,4481,2240,29072
+P0447,2024-07-18,"stomach cramps, abdominal tenderness, severe abdominal pain",abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",2,private,12196,8537,82270
+P0448,2023-08-29,radiating pain,back pain,kidney infection,"urinalysis, IV antibiotics, pain management",4,medicare,2701,1350,62728
+P0449,2023-07-09,lightheadedness,dizziness,orthostatic hypotension,"IV fluids, medication adjustment",10,uninsured,3076,3076,81537
+P0450,2024-06-13,"anaphylaxis, hives",allergic reaction,mild allergic reaction,"antihistamine administration, observation",10,medicaid,1714,685,31586
+P0451,2024-08-19,"abdominal tenderness, lower right quadrant pain",abdominal pain,pancreatitis,"CT scan, blood tests, IV fluids, pain management",1,private,6874,4811,43199
+P0452,2024-03-30,lightheadedness,dizziness,vertigo,"medication administration, head maneuvers",4,medicaid,1325,530,86714
+P0453,2023-10-23,"anaphylaxis, hives, itching",allergic reaction,mild allergic reaction,"antihistamine administration, observation",7,medicaid,3215,1286,76386
+P0454,2023-10-28,high temperature,fever,influenza,"influenza test, IV fluids, antiviral medication",4,medicare,2486,1243,10682
+P0455,2023-05-09,"fever of 102+, high temperature, sweating",fever,urinary tract infection,"urinalysis, urine culture, IV antibiotics",6,medicare,2503,1251,82113
+P0456,2024-11-12,swelling,allergic reaction,food allergy,"antihistamine administration, education",6,medicare,2446,1223,24666
+P0457,2024-11-19,"chills, sweating, fever of 102+",fever,pneumonia,"chest X-ray, blood tests, IV antibiotics, oxygen therapy",3,uninsured,3334,3334,73148
+P0458,2023-07-24,deep cut,laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",8,uninsured,4360,4360,52998
+P0459,2023-12-29,"anaphylaxis, hives",allergic reaction,food allergy,"antihistamine administration, education",2,uninsured,1835,1835,35053
+P0460,2023-05-05,"wheezing, unable to catch breath",difficulty breathing,asthma exacerbation,"nebulizer treatment, steroids, oxygen therapy",10,private,3356,2349,65407
+P0461,2024-01-11,bleeding wound,laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",4,uninsured,5427,5427,50748
+P0462,2023-08-25,"anaphylaxis, swelling",allergic reaction,mild allergic reaction,"antihistamine administration, observation",8,uninsured,3182,3182,57118
+P0463,2023-05-05,puncture wound,laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",10,uninsured,2427,2427,53263
+P0464,2025-01-28,fainting,dizziness,inner ear infection,"medication administration, balance testing",4,uninsured,2587,2587,35916
+P0465,2025-01-03,"severe back pain, radiating pain, difficulty moving",back pain,herniated disc,"MRI, pain management, neurosurgery consult",8,medicaid,5416,2166,44923
+P0466,2023-04-05,throbbing head pain,headache,intracranial hemorrhage,"CT scan, MRI, neurosurgery consult",1,private,7105,4973,64724
+P0467,2023-08-24,"high temperature, fever of 102+",fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",1,medicare,3285,1642,91051
+P0468,2024-02-07,"itching, swelling, hives",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",8,uninsured,4097,4097,39372
+P0469,2024-02-28,"radiating pain to left arm, chest pressure, chest tightness",chest pain,GERD,"medication administration, counseling",6,medicaid,1525,610,31278
+P0470,2024-03-19,"lightheadedness, vertigo",dizziness,stroke,"CT scan, MRI, thrombolytic therapy, neurology consult",1,private,14815,10370,84576
+P0471,2023-06-17,severe pain,broken bone,fracture - compression,"X-ray, pain management, bracing",1,private,2576,1803,37276
+P0472,2024-10-26,"severe headache, worst headache of life",headache,cluster headache,"oxygen therapy, pain management",7,private,3284,2298,68350
+P0473,2025-01-01,"deep cut, bleeding wound, puncture wound",laceration,complex laceration,"wound cleaning, surgical repair, IV antibiotics",8,medicaid,6003,2401,34038
+P0474,2024-01-23,"deformity, severe pain",broken bone,fracture - stress,"X-ray, MRI, casting, pain management",5,private,5512,3858,40376
+P0475,2024-07-06,"deformity, inability to move affected area, severe pain",broken bone,fracture - compound,"X-ray, surgical reduction, casting, IV antibiotics",8,medicaid,7857,3142,55415
+P0476,2024-09-24,"chest pressure, chest tightness, crushing chest pain",chest pain,heart attack,"EKG, troponin test, cardiac catheterization, stent placement",9,medicaid,43453,17381,33306
+P0477,2024-01-23,"gash, deep cut",laceration,wound with foreign body,"wound cleaning, foreign body removal, suturing, tetanus shot",6,uninsured,3122,3122,57092
+P0478,2025-02-25,sweating,fever,urinary tract infection,"urinalysis, urine culture, IV antibiotics",9,medicaid,2241,896,57108
+P0479,2023-09-02,"swelling, itching",allergic reaction,mild allergic reaction,"antihistamine administration, observation",10,medicare,2559,1279,47359
+P0480,2023-08-31,muscle spasms,back pain,herniated disc,"MRI, pain management, neurosurgery consult",10,uninsured,5906,5906,65672
+P0481,2024-09-25,puncture wound,laceration,puncture wound,"wound cleaning, tetanus shot, IV antibiotics",1,private,3229,2260,96051
+P0482,2025-01-19,chest tightness,chest pain,GERD,"medication administration, counseling",5,medicaid,1396,558,31719
+P0483,2023-12-24,"swelling, itching, anaphylaxis",allergic reaction,medication reaction,supportive care,8,private,1649,1154,87740
+P0484,2025-02-26,"radiating pain to left arm, chest tightness, chest pressure",chest pain,GERD,"medication administration, counseling",9,private,2775,1942,25567
+P0485,2023-11-14,abdominal tenderness,abdominal pain,gastritis,"endoscopy, H. pylori test, medication administration",6,uninsured,3653,3653,22873
+P0486,2023-06-19,"hives, itching, anaphylaxis",allergic reaction,anaphylaxis,"epinephrine administration, IV fluids, steroids, antihistamines",9,uninsured,2680,2680,20698
+P0487,2024-01-12,swelling,allergic reaction,food allergy,"antihistamine administration, education",10,private,2110,1477,95531
+P0488,2024-12-18,severe abdominal pain,abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",3,medicaid,14705,5882,27159
+P0489,2024-01-29,"itching, hives",allergic reaction,mild allergic reaction,"antihistamine administration, observation",2,medicaid,3061,1224,55351
+P0490,2023-08-15,sweating,fever,COVID-19,"COVID test, chest X-ray, oxygen therapy, medication administration",8,uninsured,1940,1940,82565
+P0491,2024-09-26,"radiating pain to left arm, chest pressure",chest pain,heart attack,"EKG, troponin test, cardiac catheterization, stent placement",4,private,31266,21886,22608
+P0492,2024-04-23,swelling,broken bone,fracture - simple,"X-ray, casting, pain management",4,medicare,2915,1457,51685
+P0493,2023-08-11,chest pressure,chest pain,pulmonary embolism,"CT angiogram, D-dimer test, anticoagulation",6,uninsured,4552,4552,45043
+P0494,2025-02-08,difficulty moving,back pain,herniated disc,"MRI, pain management, neurosurgery consult",2,medicare,6187,3093,14070
+P0495,2024-07-19,severe abdominal pain,abdominal pain,kidney stones,"CT scan, urinalysis, pain management, lithotripsy",5,private,11550,8084,61274
+P0496,2024-12-30,"deformity, swelling, severe pain",broken bone,fracture - compression,"X-ray, pain management, bracing",7,uninsured,3446,3446,31951
+P0497,2025-03-21,"severe abdominal pain, lower right quadrant pain",abdominal pain,appendicitis,"CT scan, blood tests, appendectomy",1,medicare,15628,7814,20479
+P0498,2024-02-17,radiating pain to left arm,chest pain,heart attack,"EKG, troponin test, cardiac catheterization, stent placement",3,uninsured,31232,31232,48460
+P0499,2024-06-04,fainting,dizziness,orthostatic hypotension,"IV fluids, medication adjustment",9,medicare,2738,1369,17206

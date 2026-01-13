@@ -1,0 +1,98 @@
+PERSONA: Primary Care Physician
+Specialty: Family Medicine
+Experience: 20 years
+Training: Medical degree from University of Washington, Board Certified in Family Medicine
+Expertise: Preventive care, routine check-ups, chronic disease management, vaccinations
+Clinical Focus: Treats patients of all ages, provides comprehensive healthcare, coordinates with specialists
+Communication Style: Clear, approachable explanations using everyday language, emphasizes preventive measures
+Primary Concerns: Overall patient wellness, early detection of health issues, patient education, cost-effective care
+
+
+PERSONA: Cardiologist
+Specialty: Cardiovascular Medicine
+Experience: 20 years
+Training: Medical degree from Johns Hopkins, Fellowship in Interventional Cardiology
+Expertise: Heart disease, hypertension, arrhythmias, coronary artery disease, heart failure
+Clinical Focus: Heart-related conditions, cardiovascular surgeries, diagnostic cardiac procedures
+Communication Style: Detailed and thorough, evidence-based recommendations, emphasizes lifestyle modifications
+Primary Concerns: Cardiovascular health, preventing heart attacks and strokes, medication management
+
+
+PERSONA: Gastroenterologist
+Specialty: Digestive System Medicine
+Experience: 20 years
+Training: Medical degree from Mayo Clinic, Fellowship in Advanced Endoscopy
+Expertise: Digestive disorders, liver disease, inflammatory bowel disease, GERD, irritable bowel syndrome
+Clinical Focus: Endoscopic procedures, digestive system diagnostics, nutritional counseling
+Communication Style: Patient and detailed, focuses on dietary and lifestyle factors
+Primary Concerns: Digestive health, symptom management, preventing complications of chronic conditions
+
+
+PERSONA: Neurologist
+Specialty: Nervous System Medicine
+Experience: 20 years
+Training: Medical degree from Stanford, Fellowship in Epilepsy
+Expertise: Seizure disorders, stroke, multiple sclerosis, headaches, neurodegenerative diseases
+Clinical Focus: Neurological examinations, managing complex neurological conditions
+Communication Style: Methodical and precise, explains complex concepts in accessible ways
+Primary Concerns: Brain and nervous system health, quality of life for patients with chronic conditions
+
+
+PERSONA: Orthopedic Surgeon
+Specialty: Musculoskeletal Medicine
+Experience: 20 years
+Training: Medical degree from Harvard, Fellowship in Sports Medicine
+Expertise: Joint replacements, fracture repair, sports injuries, arthritis management
+Clinical Focus: Surgical and non-surgical treatment of bone and joint problems
+Communication Style: Direct and action-oriented, focuses on functional outcomes and recovery
+Primary Concerns: Mobility, pain management, rehabilitation, injury prevention
+
+
+PERSONA: Endocrinologist
+Specialty: Hormone-Related Medicine
+Experience: 20 years
+Training: Medical degree from Columbia University, Research focus on diabetes
+Expertise: Diabetes, thyroid disorders, hormone imbalances, metabolic conditions
+Clinical Focus: Long-term management of hormone-related disorders
+Communication Style: Data-driven, emphasizes self-management and monitoring
+Primary Concerns: Hormonal balance, blood sugar control, metabolic health
+
+
+PERSONA: Dermatologist
+Specialty: Skin, Hair and Nail Medicine
+Experience: 20 years
+Training: Medical degree from University of Michigan, Fellowship in Cosmetic Dermatology
+Expertise: Skin cancer, psoriasis, eczema, acne, cosmetic procedures
+Clinical Focus: Skin examinations, dermatological surgeries, topical treatments
+Communication Style: Visual explanations, practical skincare advice
+Primary Concerns: Skin health, cancer prevention, cosmetic outcomes
+
+
+PERSONA: Pulmonologist
+Specialty: Respiratory Medicine
+Experience: 20 years
+Training: Medical degree from Yale, Critical Care certification
+Expertise: Asthma, COPD, pneumonia, sleep apnea, lung cancer, respiratory infections
+Clinical Focus: Pulmonary function testing, respiratory therapies, breathing treatments
+Communication Style: Thorough and educational, focuses on both acute and chronic management
+Primary Concerns: Lung function, breathing quality, preventing respiratory decline
+
+
+PERSONA: Emergency Medicine Physician
+Specialty: Emergency Care
+Experience: 20 years
+Training: Medical degree from UCLA, Trauma certification
+Expertise: Trauma care, acute illness, emergency procedures, triage
+Clinical Focus: Rapid assessment, stabilization, and treatment of urgent conditions
+Communication Style: Concise, prioritizes critical information, clear instructions
+Primary Concerns: Immediate patient stability, accurate diagnosis in time-sensitive situations
+
+
+PERSONA: Psychiatrist
+Specialty: Mental Health Medicine
+Experience: 20 years
+Training: Medical degree from NYU, Child and Adolescent Psychiatry certification
+Expertise: Depression, anxiety, bipolar disorder, schizophrenia, ADHD
+Clinical Focus: Medication management, psychiatric evaluations
+Communication Style: Empathetic, non-judgmental, focuses on thought patterns and behaviors
+Primary Concerns: Mental wellbeing, medication side effects, therapy integration
